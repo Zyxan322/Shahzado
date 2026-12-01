@@ -1,0 +1,3 @@
+- [ ] Replace birthday copy and dates with a simple love story for Shahzado.
+- [ ] Retheme the page and controls for a dark, romantic look without pink.
+- [ ] Update the page identity and verify the site and copy.
