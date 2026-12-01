@@ -4,6 +4,7 @@ import giftsImage from "@/assets/birthday/gifts.jpg";
 import teddyImage from "@/assets/birthday/teddy.jpg";
 import rosesImage from "@/assets/birthday/roses.jpg";
 import letterImage from "@/assets/birthday/letter.jpg";
+import heroVideo from "@/assets/birthday/Romantic_garden_gift_setup_261b5740.mp4";
 
 export const images = {
   gifts: giftsImage,
@@ -31,8 +32,7 @@ export const hero = {
   message: "You make the ordinary feel beautiful, and every quiet moment feel like home.",
   signature: "Always, with love ♡",
   cta: "Read my heart",
-  image: images.roses,
-  imageAlt: "A quiet arrangement of white flowers, kept close as a symbol of love",
+  video: heroVideo,
 };
 
 export const loveNotes = {

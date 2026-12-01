@@ -10,7 +10,24 @@ export function Hero() {
       id="top"
       className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-6 pb-24 pt-32 text-center"
     >
-      <div className="absolute inset-0" style={{ background: "var(--hero-backdrop)" }} aria-hidden="true" />
+      <video
+        src={hero.video}
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="metadata"
+        aria-hidden="true"
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(180deg, oklch(0.105 0.008 80 / 58%), oklch(0.105 0.008 80 / 48%) 48%, oklch(0.105 0.008 80 / 88%))",
+        }}
+        aria-hidden="true"
+      />
       <HeartSparkles hearts={7} sparkles={12} />
       <RosePetals count={14} />
 
@@ -50,24 +67,6 @@ export function Hero() {
         >
           {hero.signature}
         </motion.p>
-
-        <motion.div
-          initial={{ opacity: 0, y: 42, scale: 0.96 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 1.4, delay: 0.3, ease: [0.2, 0.8, 0.2, 1] }}
-          className="mt-9"
-        >
-          <div className="rounded-[2rem] p-[5px]" style={{ backgroundImage: "var(--gradient-gold)", boxShadow: "var(--shadow-glow-gold), var(--shadow-soft)" }}>
-            <img
-              src={hero.image}
-              alt={hero.imageAlt}
-              width={1024}
-              height={640}
-              fetchPriority="high"
-              className="aspect-[4/3] w-[min(28rem,82vw)] rounded-[1.75rem] object-cover"
-            />
-          </div>
-        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}
